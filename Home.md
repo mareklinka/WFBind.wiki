@@ -33,7 +33,7 @@ BindingManager.For(this).Bind(GreetingLabel, _ => _.Text).To(_myViewModel, vm =>
 ```
 Run the application and open the form. The label will automatically display the text `Hello, world!`. And that's it, you just created your first databinding using WFBind!
 
-The binding automatically reacts to changes in the viewmodel, so iy you add a button to your form that changes the `Greeting` property, the label will reflect the change:
+The binding automatically reacts to changes in the viewmodel, so if you add a button to your form that changes the `Greeting` property, the label will reflect the change:
 
 ```csharp
 private void button1_Click(object sender, EventArgs e)
