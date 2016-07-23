@@ -29,7 +29,9 @@ Set the default value for the `_greeting` field to whatever you like, e.g. `Hell
 ```csharp
 _myViewModel = new MyViewModel();
 BindingManager.Bind(this).To(_myViewModel);
-BindingManager.For(this).Bind(GreetingLabel, _ => _.Text).To(_myViewModel, vm => vm.Greeting);
+BindingManager.For(this)
+              .Bind(GreetingLabel, _ => _.Text)
+              .To(_myViewModel, vm => vm.Greeting);
 ```
 Run the application and open the form. The label will automatically display the text `Hello, world!`. And that's it, you just created your first databinding using WFBind!
 
