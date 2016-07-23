@@ -31,7 +31,7 @@ _myViewModel = new MyViewModel();
 BindingManager.Bind(this).To(_myViewModel);
 BindingManager.For(this)
               .Bind(GreetingLabel, _ => _.Text)
-              .To(_myViewModel, vm => vm.Greeting);
+              .To(_myViewModel, _ => _.Greeting);
 ```
 Run the application and open the form. The label will automatically display the text `Hello, world!`. And that's it, you just created your first databinding using WFBind!
 
